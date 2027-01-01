@@ -36,18 +36,16 @@ A virtualized enterprise-style Windows infrastructure built with VMware Workstat
 | --- | --- | --- |
 | Guest OS | Windows Server 2025 | Windows 10 Pro |
 | Role | Domain controller / DNS | Domain workstation |
-| Allocated vCPU | To record | To record |
-| Allocated RAM | To record | To record |
-| Virtual disk capacity | To record | To record |
+| Allocated vCPU | 2 | 2 |
+| Allocated RAM | 3 GB | 2 GB |
+| Virtual disk capacity | 40 GB | 60 GB |
 | Virtual network | VMnet8 (NAT) | VMnet8 (NAT) |
 | IPv4 | `10.0.2.10/24` | `10.0.2.20/24` |
 | Gateway | `10.0.2.2` | `10.0.2.2` |
-| Preferred DNS | Server NIC value to verify | `10.0.2.10` |
+| Preferred DNS | `10.0.2.10` | `10.0.2.10` |
 | Domain | `shivamlab.local` | `shivamlab.local` |
 
 Host prerequisites: hardware virtualization enabled, VMware Workstation Pro, sufficient CPU/RAM and storage to run both VMs simultaneously, and Windows installation media. Record actual allocations from VMware VM settings rather than substituting recommended specifications.
-
-> Windows 10 Pro is retained for this lab. Standard Windows 10 support ended in October 2025; use an appropriately supported or isolated endpoint for security-sensitive workloads.
 
 ## Architecture
 
