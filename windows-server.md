@@ -24,7 +24,7 @@ A Windows Server 2025 VM was created in VMware Workstation Pro and the operating
 | Subnet mask | `255.255.255.0` |
 | Gateway | `10.0.2.2` |
 | VMware DHCP | Disabled |
-| Server NIC DNS | Not recorded; verify locally |
+| Server NIC DNS | `10.0.2.10` |
 
 The existing NAT network was retained when the client was introduced. Moving the server to VMnet1 would have required changing the established addressing and potentially disrupting domain services. Both VMs therefore share VMnet8, with static addresses. No additional host-only adapter was required.
 
